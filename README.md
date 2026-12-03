@@ -1,6 +1,27 @@
-# Antigravity Google Account Switcher & Token Manager v4.0.0 (Open Source)
+<div align="center">
 
-Aplicación de escritorio nativa para Windows construida en **C# (.NET Framework 4.8 / WPF)** diseñada para alternar perfiles de Google en Antigravity IDE, administrar tokens con cifrado de seguridad y monitorear cuotas en tiempo real sin dependencias externas.
+# ⚡ Antigravity Switcher — Little Suite
+
+**Aplicación de escritorio nativa para Windows construida en C# (.NET Framework 4.8 / WPF) diseñada para alternar perfiles de Google en Antigravity IDE, administrar tokens con cifrado de seguridad y monitorear cuotas en tiempo real sin dependencias externas.**
+
+<p align="center">
+  <a href="https://square-union-8bc2.littleldemon420.workers.dev/" target="_blank">
+    <img src="https://raw.githubusercontent.com/LittleDemon420/LittleDemon420/main/assets/little-suite-btn.svg" alt="Visitar Little Suite - Web Oficial" width="460" />
+  </a>
+</p>
+
+<p align="center">
+  
+<img width="1024" height="682" alt="01-dashboard" src="https://github.com/user-attachments/assets/bf18046a-1243-4ba9-8767-e5e836be7724" />
+  
+<img width="1024" height="687" alt="02-ajustes" src="https://github.com/user-attachments/assets/818ec588-7db4-4e08-8dd8-67568c79e936" />
+  
+<img width="1024" height="575" alt="03-modo-transparente" src="https://github.com/user-attachments/assets/b1c5ebc3-0d96-4312-aa7a-88400ecd9fc6" />
+
+
+</p>
+
+</div>
 
 ---
 
@@ -42,7 +63,7 @@ Aplicación de escritorio nativa para Windows construida en **C# (.NET Framework
 
 ### 3. Personalización y Temas
 - **18 Colores de Acento y Resplandor**: Selector visual de colores vibrantes (Google Blue, Cyan Neón, Esmeralda, Carmesí, Púrpura, etc.) o entrada personalizada en hexadecimal (`#RRGGBB`).
-- **6 Temas de Fondo Oscuro**:
+- **6 Temas de Fondo Oscuro + Modo Cristal Transparente**:
   - *Google Material Dark* (`#202124`)
   - *OLED Pitch Black* (`#0A0A0C` - Negro absoluto)
   - *Negro AMOLED* (`#000000` - Negro AMOLED con superficies carbón)
