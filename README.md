@@ -10,37 +10,33 @@
   </a>
 </p>
 
-<p align="center">
-  
-<img width="1024" height="682" alt="01-dashboard" src="https://github.com/user-attachments/assets/bf18046a-1243-4ba9-8767-e5e836be7724" />
-  
-<img width="1024" height="687" alt="02-ajustes" src="https://github.com/user-attachments/assets/818ec588-7db4-4e08-8dd8-67568c79e936" />
-  
-<img width="1024" height="575" alt="03-modo-transparente" src="https://github.com/user-attachments/assets/b1c5ebc3-0d96-4312-aa7a-88400ecd9fc6" />
-
-
-</p>
-
 </div>
 
 ---
 
 ## 📸 Capturas de Pantalla
 
-### 🖤 Modo Oscuro Sólido
-<p align="center">
-  <img src="screenshots/01-dashboard.png" alt="Antigravity Switcher - Panel Principal (Modo Oscuro)" width="860" />
-</p>
-
-### 🎨 Ajustes y Personalización
-<p align="center">
-  <img src="screenshots/02-ajustes.png" alt="Antigravity Switcher - Ajustes y Personalización" width="860" />
-</p>
+<div align="center">
+<table>
+  <tr>
+    <th align="center">🖤 Modo Oscuro Sólido</th>
+    <th align="center">🎨 Ajustes y Personalización</th>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/bf18046a-1243-4ba9-8767-e5e836be7724" alt="Antigravity Switcher - Panel Principal (Modo Oscuro)" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github.com/user-attachments/assets/818ec588-7db4-4e08-8dd8-67568c79e936" alt="Antigravity Switcher - Ajustes y Personalización" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ### 💎 Modo Transparente (Efecto Cristal)
 <p align="center">
-  <img src="screenshots/03-modo-transparente.png" alt="Antigravity Switcher - Modo Transparente (Efecto Cristal)" width="860" />
+  <img src="https://github.com/user-attachments/assets/b1c5ebc3-0d96-4312-aa7a-88400ecd9fc6" alt="Antigravity Switcher - Modo Transparente (Efecto Cristal)" width="100%" />
 </p>
+</div>
 
 ---
 
